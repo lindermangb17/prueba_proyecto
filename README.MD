@@ -20,7 +20,14 @@ Lista de sintatxis aprendida el día de hoy
 
 ![Placeholder](home/camper/Linderman/prueba_proyecto/Imagenes/RikiQuaresma.jpeg)
 
-dodo
+
+git checkout NOMBRE DE RAMA -> cambiar de rama
+
+git branch -> Ver las ramas
+
+git branch -m NUEVO NOMBRE -> Cambiar nombre de rama 
+
+git branch -D NOMBRE RAMA QUE VOY A BORRAR -> Borrar rama
 
 
 
