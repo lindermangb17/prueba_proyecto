@@ -18,7 +18,7 @@ Lista de sintatxis aprendida el día de hoy
 ```
 ## imagenes
 
-![Placeholder](home/camper/Linderman/prueba_proyecto/Imagenes/RikiQuaresma.jpeg)
+![Placeholder](https://www.caranddriver.com/es/coches/novedades/a46125504/audi-r8-japan-final-edition/)
 
 
 git checkout NOMBRE DE RAMA -> cambiar de rama
